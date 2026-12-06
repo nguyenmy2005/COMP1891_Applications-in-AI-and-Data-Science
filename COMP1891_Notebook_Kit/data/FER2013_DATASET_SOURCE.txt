@@ -1,0 +1,5 @@
+FER2013 dataset (not bundled): https://www.kaggle.com/datasets/msambare/fer2013
+Download in Google Colab with: kagglehub.dataset_download("msambare/fer2013")
+For coursework six classes: angry, fear (frightful), happy, neutral, sad, surprise.
+Excluded from 7-class FER2013: disgust.
+Do not use the original Employees images for training; those are only the coursework application/test set.
